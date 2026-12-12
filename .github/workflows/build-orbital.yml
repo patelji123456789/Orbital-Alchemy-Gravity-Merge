@@ -27,7 +27,7 @@ jobs:
 
       - name: Install dependencies & Build React Vite Bundle (dist/)
         run: |
-          npm ci || npm install
+          npm ci || npm install --legacy-peer-deps
           npm run build
 
       - name: Sync Capacitor Android
