@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Orbital Alchemy: Gravity Merge</string>
+    <string name="title_activity_main">Orbital Alchemy: Gravity Merge</string>
+    <string name="package_name">com.housezee.orbitalalchemy</string>
+    <string name="custom_url_scheme">com.housezee.orbitalalchemy</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Orbital Alchemy: Gravity Merge",
+  "description": "A 360-degree magnetic core physics puzzle game where you rotate orbiting crystal orbs, trigger repel pulses, forge Supernova Stars, and survive endless gravitational waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

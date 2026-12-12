@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100dvh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: 'Avenir Next', 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Avenir Next', 'Trebuchet MS', 'SF Pro Display', system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-numeric {
+  font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Menlo', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-area-shell {
+  height: 100dvh;
+  width: 100vw;
+  overflow: hidden;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.hud-text-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px rgba(4, 6, 14, 0.72);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+
+@keyframes modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-enter {
+  animation: modal-enter 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-enter {
+    animation: none;
+  }
+}
